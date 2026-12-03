@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop - Lucky Styles</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="shop-page">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <div class="navbar">
+
+                <a href="index.html" class="logo">
+                    Lucky Styles
+                </a>
+
+                <nav class="nav-links">
+
+                    <a href="index.html">Home</a>
+
+                    <a href="shop.html" class="active">
+                        Shop
+                    </a>
+
+                    <a href="categories.html">
+                        Categories
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                </nav>
+
+                <div class="nav-actions">
+
+                    <input
+                        type="text"
+                        id="shopSearch"
+                        placeholder="Search products..."
+                    >
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                    <a href="wishlist.html">
+                        ♡
+                    </a>
+
+                    <a href="cart.html">
+                        🛒
+                        <span id="cartCount">0</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SHOP HERO ================= -->
+
+    <main>
+
+        <section class="shop-hero">
+
+            <div class="container">
+
+                <div class="shop-hero-content">
+
+                    <p>LUCKY STYLES</p>
+
+                    <h1>Shop Our Collection</h1>
+
+                    <span>
+                        Discover the latest fashion, beauty,
+                        accessories and lifestyle products.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SHOP SECTION ================= -->
+
+        <section class="shop-section">
+
+            <div class="container">
+
+                <div class="shop-layout">
+
+
+                    <!-- ========== SIDEBAR ========== -->
+
+                   
+<aside class="shop-sidebar">
+
+    <h3>Categories</h3>
+
+    <label>
+        <input type="checkbox" class="category-filter" value="Fashion">
+        Fashion
+    </label>
+
+    <label>
+        <input type="checkbox" class="category-filter" value="Beauty">
+        Beauty
+    </label>
+
+    <label>
+        <input type="checkbox" class="category-filter" value="Accessories">
+        Accessories
+    </label>
+
+    <label>
+        <input type="checkbox" class="category-filter" value="Lifestyle">
+        Lifestyle
+    </label>
+
+    <h3 class="filter-title">Price</h3>
+
+    <label>
+        <input type="checkbox" class="price-filter" value="under-1000">
+        Under Rs. 1,000
+    </label>
+
+    <label>
+        <input type="checkbox" class="price-filter" value="1000-3000">
+        Rs. 1,000 - Rs. 3,000
+    </label>
+
+    <label>
+        <input type="checkbox" class="price-filter" value="3000-5000">
+        Rs. 3,000 - Rs. 5,000
+    </label>
+
+    <label>
+        <input type="checkbox" class="price-filter" value="above-5000">
+        Above Rs. 5,000
+    </label>
+
+</aside>
+
+
+
+                    <!-- ========== PRODUCTS ========== -->
+
+                    <div class="shop-products">
+
+                        <div class="shop-topbar">
+
+                            <div>
+                                <h2>All Products</h2>
+
+                                <p>
+                                    Showing our latest products
+                                </p>
+                            </div>
+
+                            <select id="sortProducts">
+
+                                <option value="default">
+                                    Sort By
+                                </option>
+
+                                <option value="low">
+                                    Price: Low to High
+                                </option>
+
+                                <option value="high">
+                                    Price: High to Low
+                                </option>
+
+                                <option value="newest">
+                                    Newest
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- PRODUCT GRID -->
+
+                        <div class="shop-product-grid">
+
+
+                            <!-- PRODUCT 1 -->
+
+                            <div class="product-card">
+
+                                <div class="product-image">
+
+                                    <span class="product-badge">
+                                        New
+                                    </span>
+
+                                    <button class="wishlist-btn">
+                                        ♡
+                                    </button>
+
+                                    <img
+                                        src="assets/images/product-1.jpg.jpg"
+                                        alt="Fashion Product"
+                                    >
+
+                                </div>
+
+                                <div class="product-info">
+
+                                    <p class="product-category">
+                                        Fashion
+                                    </p>
+
+                                    <h3>
+                                        Stylish Dress
+                                    </h3>
+
+                                    <div class="product-rating">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+
+                                    <div class="product-bottom">
+
+                                        <strong>
+                                            Rs. 2,499
+                                        </strong>
+
+                                        <button class="add-cart-btn">
+                                            Add to Cart
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- PRODUCT 2 -->
+
+                            <div class="product-card">
+
+                                <div class="product-image">
+
+                                    <span class="product-badge">
+                                        Sale
+                                    </span>
+
+                                    <button class="wishlist-btn">
+                                        ♡
+                                    </button>
+
+                                    <img
+                                        src="assets/images/product-2.jpg.jpg"
+                                        alt="Beauty Product"
+                                    >
+
+                                </div>
+
+                                <div class="product-info">
+
+                                    <p class="product-category">
+                                        Beauty
+                                    </p>
+
+                                    <h3>
+                                        Beauty Collection
+                                    </h3>
+
+                                    <div class="product-rating">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+
+                                    <div class="product-bottom">
+
+                                        <strong>
+                                            Rs. 1,799
+                                        </strong>
+
+                                        <button class="add-cart-btn">
+                                            Add to Cart
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- PRODUCT 3 -->
+
+                            <div class="product-card">
+
+                                <div class="product-image">
+
+                                    <button class="wishlist-btn">
+                                        ♡
+                                    </button>
+
+                                    <img
+                                        src="assets/images/product-3.jpg"
+                                        alt="Accessories Product"
+                                    >
+
+                                </div>
+
+                                <div class="product-info">
+
+                                    <p class="product-category">
+                                        Accessories
+                                    </p>
+
+                                    <h3>
+                                        Premium Hand Bag
+                                    </h3>
+
+                                    <div class="product-rating">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+
+                                    <div class="product-bottom">
+
+                                        <strong>
+                                            Rs. 3,499
+                                        </strong>
+
+                                        <button class="add-cart-btn">
+                                            Add to Cart
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- PRODUCT 4 -->
+
+                            <div class="product-card">
+
+                                <div class="product-image">
+
+                                    <span class="product-badge">
+                                        New
+                                    </span>
+
+                                    <button class="wishlist-btn">
+                                        ♡
+                                    </button>
+
+                                    <img
+                                        src="assets/images/product-4.jpg"
+                                        alt="Lifestyle Product"
+                                    >
+
+                                </div>
+
+                                <div class="product-info">
+
+                                    <p class="product-category">
+                                        Lifestyle
+                                    </p>
+
+                                    <h3>
+                                        Premium Lifestyle Item
+                                    </h3>
+
+                                    <div class="product-rating">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+
+                                    <div class="product-bottom">
+
+                                        <strong>
+                                            Rs. 2,999
+                                        </strong>
+
+                                        <button class="add-cart-btn">
+                                            Add to Cart
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div>
+                    <h3>Lucky Styles</h3>
+                    <p>
+                        Your trusted online shopping store.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+                <div>
+                    <h4>Shop</h4>
+
+                    <a href="categories.html">Categories</a>
+                    <a href="wishlist.html">Wishlist</a>
+                    <a href="cart.html">Cart</a>
+                    <a href="orders.html">Orders</a>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+
+                    <p>Email: support@luckystyles.com</p>
+                    <p>Phone: +92 300 0000000</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/app.js"></script>
+    <script src="js/products.js"></script>
+
+</body>
+
+</html>

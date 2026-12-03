@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout - Lucky Styles</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+    <link
+        rel="stylesheet"
+        href="css/responsive.css">
+
+</head>
+
+
+<body class="checkout-page">
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <div class="navbar">
+
+                <a
+                    href="index.html"
+                    class="logo">
+
+                    Lucky Styles
+
+                </a>
+
+
+                <nav class="nav-links">
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="shop.html">
+                        Shop
+                    </a>
+
+                    <a href="categories.html">
+                        Categories
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                </nav>
+
+
+                <div class="nav-actions">
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                    <a href="wishlist.html">
+                        ♡
+                    </a>
+
+                    <a href="cart.html">
+                        🛒
+                        <span id="cartCount">0</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= CHECKOUT ================= -->
+
+    <main>
+
+        <section class="checkout-section">
+
+            <div class="container">
+
+
+                <div class="checkout-title">
+
+                    <p>
+                        LUCKY STYLES
+                    </p>
+
+                    <h1>
+                        Checkout
+                    </h1>
+
+                    <span>
+                        Complete your order details
+                    </span>
+
+                </div>
+
+
+
+                <div class="checkout-layout">
+
+
+                    <!-- ================= FORM ================= -->
+
+                    <div class="checkout-form">
+
+                        <form id="checkoutForm">
+
+
+                            <!-- CUSTOMER INFORMATION -->
+
+                            <div class="checkout-card">
+
+                                <h2>
+                                    Customer Information
+                                </h2>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label>
+                                            First Name
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="firstName"
+                                            required
+                                            placeholder="Enter first name">
+
+                                    </div>
+
+
+                                    <div class="form-group">
+
+                                        <label>
+                                            Last Name
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="lastName"
+                                            required
+                                            placeholder="Enter last name">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        required
+                                        placeholder="example@email.com">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Phone Number
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="phone"
+                                        required
+                                        placeholder="+92 300 0000000">
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- ================= ADDRESS ================= -->
+
+                            <div class="checkout-card">
+
+                                <h2>
+                                    Delivery Address
+                                </h2>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Address
+                                    </label>
+
+                                    <textarea
+                                        id="address"
+                                        required
+                                        placeholder="House / Street / Area"></textarea>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label>
+                                            City
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="city"
+                                            required
+                                            placeholder="Karachi">
+
+                                    </div>
+
+
+                                    <div class="form-group">
+
+                                        <label>
+                                            Postal Code
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="postalCode"
+                                            placeholder="75000">
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- ================= PAYMENT ================= -->
+
+                           
+
+<!-- ==========================================
+     LUCKY STYLES — PAYMENT METHODS
+========================================== -->
+
+<div class="checkout-card payment-card">
+
+    <div class="checkout-card-heading">
+        <span class="section-eyebrow">SECURE CHECKOUT</span>
+        <h2>Payment Method</h2>
+        <p>Choose your preferred payment option.</p>
+    </div>
+
+
+    <!-- PAYMENT OPTIONS -->
+
+    <div class="payment-options">
+
+        <!-- CASH ON DELIVERY -->
+
+        <!-- <label class="payment-option">
+            <input
+                type="radio"
+                name="paymentMethod"
+                value="cod"
+                checked
+            >
+
+            <span class="payment-icon">📦</span>
+
+            <span class="payment-option-content">
+                <strong>Cash on Delivery</strong>
+                <small>Pay when your order arrives.</small>
+            </span>
+        </label> -->
+
+
+        <!-- BANK TRANSFER -->
+
+        <label class="payment-option">
+            <input
+                type="radio"
+                name="paymentMethod"
+                value="bank"
+            >
+
+            <span class="payment-icon">🏦</span>
+
+            <span class="payment-option-content">
+                <strong>Bank Transfer</strong>
+                <small>Transfer to our verified bank account.</small>
+            </span>
+        </label>
+
+
+        <!-- EASYPAISA -->
+
+        <label class="payment-option">
+            <input
+                type="radio"
+                name="paymentMethod"
+                value="easypaisa"
+            >
+
+            <span class="payment-icon">📱</span>
+
+            <span class="payment-option-content">
+                <strong>Easypaisa</strong>
+                <small>Pay using your mobile wallet.</small>
+            </span>
+        </label>
+
+
+        <!-- JAZZCASH -->
+
+        <label class="payment-option">
+            <input
+                type="radio"
+                name="paymentMethod"
+                value="jazzcash"
+            >
+
+            <span class="payment-icon">📲</span>
+
+            <span class="payment-option-content">
+                <strong>JazzCash</strong>
+                <small>Pay using your mobile wallet.</small>
+            </span>
+        </label>
+
+
+        <!-- SADAPAY -->
+
+        <label class="payment-option">
+            <input
+                type="radio"
+                name="paymentMethod"
+                value="sadapay"
+            >
+
+            <span class="payment-icon">💳</span>
+
+            <span class="payment-option-content">
+                <strong>SadaPay / Card Transfer</strong>
+                <small>Use only an available, verified payment method.</small>
+            </span>
+        </label>
+
+    </div>
+
+
+    <!-- ======================================
+         BANK TRANSFER DETAILS
+    ======================================= -->
+
+    <div
+        id="bankDetails"
+        class="payment-details"
+        hidden
+    >
+
+        <h3>Bank Transfer Details</h3>
+
+        <p class="payment-note">
+            Transfer the exact order amount to the verified
+            account below. Keep your transaction reference.
+        </p>
+
+        <div class="payment-detail-row">
+            <span>Bank Name</span>
+            <strong>YOUR BANK NAME</strong>
+        </div>
+
+        <div class="payment-detail-row">
+            <span>Account Title</span>
+            <strong>YOUR VERIFIED ACCOUNT TITLE</strong>
+        </div>
+
+        <div class="payment-detail-row">
+            <span>Account Number</span>
+            <strong>YOUR ACCOUNT NUMBER</strong>
+        </div>
+
+        <div class="payment-detail-row">
+            <span>IBAN</span>
+            <strong>YOUR VERIFIED IBAN</strong>
+        </div>
+
+    </div>
+
+
+    <!-- ======================================
+         EASYPAISA DETAILS
+    ======================================= -->
+
+    <div
+        id="easypaisaDetails"
+        class="payment-details"
+        hidden
+    >
+
+        <h3>Easypaisa Payment</h3>
+
+        <div class="payment-detail-row">
+            <span>Wallet Number</span>
+            <strong>YOUR VERIFIED EASYPAISA NUMBER</strong>
+        </div>
+
+        <div class="payment-detail-row">
+            <span>Account Title</span>
+            <strong>YOUR VERIFIED ACCOUNT TITLE</strong>
+        </div>
+
+        <p class="payment-note">
+            Keep your transaction ID and receipt.
+            Payment must be verified before it is marked as paid.
+        </p>
+
+    </div>
+
+
+    <!-- ======================================
+         JAZZCASH DETAILS
+    ======================================= -->
+
+    <div
+        id="jazzcashDetails"
+        class="payment-details"
+        hidden
+    >
+
+        <h3>JazzCash Payment</h3>
+
+        <div class="payment-detail-row">
+            <span>Wallet Number</span>
+            <strong>YOUR VERIFIED JAZZCASH NUMBER</strong>
+        </div>
+
+        <div class="payment-detail-row">
+            <span>Account Title</span>
+            <strong>YOUR VERIFIED ACCOUNT TITLE</strong>
+        </div>
+
+        <p class="payment-note">
+            Keep your transaction ID and receipt.
+            Payment must be verified before it is marked as paid.
+        </p>
+
+    </div>
+
+
+    <!-- ======================================
+         SADAPAY / CARD TRANSFER DETAILS
+    ======================================= -->
+
+    <div
+        id="sadapayDetails"
+        class="payment-details"
+        hidden
+    >
+
+        <h3>SadaPay / Card Transfer</h3>
+
+        <p class="payment-note">
+            Use this option only after adding and verifying
+            the actual payment instructions for your business.
+            Do not enter card PINs or OTPs on this website.
+        </p>
+
+        <div class="payment-detail-row">
+            <span>Payment Instructions</span>
+            <strong>Configure verified details before enabling</strong>
+        </div>
+
+    </div>
+
+
+    <!-- ======================================
+         PAYMENT PROOF
+    ======================================= -->
+
+    <div
+        id="paymentProofSection"
+        class="payment-proof-section"
+        hidden
+    >
+
+        <h3>Transaction Details</h3>
+
+        <p>
+            After making a transfer, submit your transaction
+            reference and receipt for verification.
+        </p>
+
+        <div class="form-group">
+
+            <label for="transactionId">
+                Transaction ID / Reference
+            </label>
+
+            <input
+                type="text"
+                id="transactionId"
+                name="transactionId"
+                placeholder="Enter transaction reference"
+                maxlength="100"
+                autocomplete="off"
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="paymentReceipt">
+                Upload Payment Receipt
+            </label>
+
+            <input
+                type="file"
+                id="paymentReceipt"
+                name="paymentReceipt"
+                accept="image/jpeg,image/png,image/webp,application/pdf"
+            >
+
+            <small>
+                Accepted formats: JPG, PNG, WebP or PDF.
+            </small>
+
+        </div>
+
+        <p class="payment-note">
+            Submitting a receipt does not confirm payment.
+            Your order will remain pending verification until
+            the payment is independently verified.
+        </p>
+
+    </div>
+
+</div>
+
+
+                    <!-- ================= ORDER SUMMARY ================= -->
+
+                    <aside class="checkout-summary">
+
+                        <h2>
+                            Your Order
+                        </h2>
+
+
+                        <div
+                            id="checkoutItems"
+                            class="checkout-items">
+                        </div>
+
+
+                        <div class="checkout-summary-line">
+                        </div>
+
+
+                        <div class="checkout-summary-row">
+
+                            <span>
+                                Subtotal
+                            </span>
+
+                            <strong id="checkoutSubtotal">
+                                Rs. 0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="checkout-summary-row">
+
+                            <span>
+                                Delivery
+                            </span>
+
+                            <strong id="checkoutDelivery">
+                                Rs. 0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="checkout-total">
+
+                            <span>
+                                Total
+                            </span>
+
+                            <strong id="checkoutTotal">
+                                Rs. 0
+                            </strong>
+
+                        </div>
+                        <!-- ================= PLACE ORDER ================= -->
+
+<button
+    type="submit"
+    class="place-order-btn"
+>
+    Place Order
+</button>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div>
+
+                    <h3>
+                        Lucky Styles
+                    </h3>
+
+                    <p>
+                        Your trusted online shopping store.
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h4>
+                        Quick Links
+                    </h4>
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="shop.html">
+                        Shop
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                </div>
+
+
+                <div>
+
+                    <h4>
+                        Shop
+                    </h4>
+
+                    <a href="categories.html">
+                        Categories
+                    </a>
+
+                    <a href="wishlist.html">
+                        Wishlist
+                    </a>
+
+                    <a href="cart.html">
+                        Cart
+                    </a>
+
+                    <a href="orders.html">
+                        Orders
+                    </a>
+
+                </div>
+
+
+                <div>
+
+                    <h4>
+                        Contact
+                    </h4>
+
+                    <p>
+                        Email: support@luckystyles.com
+                    </p>
+
+                    <p>
+                        Phone: +92 300 0000000
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/checkout.js"></script>
+
+</body>
+
+</html>

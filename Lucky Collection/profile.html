@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | Lucky Styles</title>
+
+    <link
+        rel="stylesheet"
+        href="./css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+
+            <!-- LOGO -->
+
+            <a
+                href="index.html"
+                class="logo">
+
+                Lucky<span>Styles</span>
+
+            </a>
+
+
+            <!-- NAV LINKS -->
+
+            <nav class="nav-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="categories.html">
+                    Shop
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <!-- NAV ACTIONS -->
+
+            <div class="nav-actions">
+
+                <a
+                    href="wishilst.html"
+                    class="nav-icon">
+
+                    ♡
+
+                </a>
+
+
+                <a
+                    href="profile.html"
+                    class="nav-icon active">
+
+                    👤
+
+                </a>
+
+
+                <a
+                    href="login.html"
+                    class="nav-login"
+                    id="navLogin">
+
+                    Login
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= PROFILE ================= -->
+
+    <main>
+
+
+        <!-- PROFILE HERO -->
+
+        <section class="profile-hero">
+
+            <div class="profile-hero-content">
+
+                <p class="profile-subtitle">
+                    MY ACCOUNT
+                </p>
+
+                <h1>
+                    Welcome to
+                    <span>Lucky Styles</span>
+                </h1>
+
+                <p>
+                    Manage your account, orders and shopping
+                    preferences from one place.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PROFILE SECTION -->
+
+        <section class="profile-section">
+
+            <div class="profile-container">
+
+
+                <!-- ================= PROFILE CARD ================= -->
+
+                <div class="profile-card">
+
+
+                    <!-- PROFILE HEADER -->
+
+                    <div class="profile-card-header">
+
+                        <div class="profile-avatar">
+
+                            <span id="profileInitial">
+                                U
+                            </span>
+
+                        </div>
+
+
+                        <div class="profile-user-info">
+
+                            <p class="profile-label">
+                                ACCOUNT
+                            </p>
+
+                            <h2 id="profileName">
+                                User
+                            </h2>
+
+                            <p id="profileEmail">
+                                Loading...
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ACCOUNT STATUS -->
+
+                    <div class="profile-status">
+
+                        <span class="status-dot"></span>
+
+                        <span id="accountStatus">
+                            Account Active
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ================= ACCOUNT GRID ================= -->
+
+                <div class="account-grid">
+
+
+                    <!-- ORDERS -->
+
+                    <a
+                        href="#"
+                        class="account-card">
+
+                        <div class="account-icon">
+                            📦
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                My Orders
+                            </h3>
+
+                            <p>
+                                View your orders and track
+                                deliveries.
+                            </p>
+
+                        </div>
+
+                        <span class="account-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <!-- WISHLIST -->
+
+                    <a
+                        href="wishilst.html"
+                        class="account-card">
+
+                        <div class="account-icon">
+                            ♡
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Wishlist
+                            </h3>
+
+                            <p>
+                                View products you saved
+                                for later.
+                            </p>
+
+                        </div>
+
+                        <span class="account-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <!-- RETURNS -->
+
+                    <a
+                        href="retrun.html"
+                        class="account-card">
+
+                        <div class="account-icon">
+                            ↩
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Returns
+                            </h3>
+
+                            <p>
+                                Manage your return requests
+                                and refunds.
+                            </p>
+
+                        </div>
+
+                        <span class="account-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <!-- SHOP -->
+
+                    <a
+                        href="categories.html"
+                        class="account-card">
+
+                        <div class="account-icon">
+                            🛍
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Continue Shopping
+                            </h3>
+
+                            <p>
+                                Explore our latest products
+                                and collections.
+                            </p>
+
+                        </div>
+
+                        <span class="account-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- ================= ACCOUNT ACTIONS ================= -->
+
+                <div class="profile-actions">
+
+                    <h2>
+                        Account Settings
+                    </h2>
+
+                    <p>
+                        Manage your Lucky Styles account.
+                    </p>
+
+
+                    <div class="profile-action-buttons">
+
+                        <button
+                            type="button"
+                            id="logoutBtn"
+                            class="logout-btn">
+
+                            Logout
+
+                        </button>
+
+                    </div>
+
+
+                    <p
+                        id="profileMessage"
+                        class="profile-message">
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-brand">
+
+                <a
+                    href="index.html"
+                    class="logo">
+
+                    Lucky<span>Styles</span>
+
+                </a>
+
+                <p>
+                    Style, quality and convenience —
+                    all in one place.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>
+                    Quick Links
+                </h4>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="categories.html">
+                    Shop
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>
+                    Customer
+                </h4>
+
+                <a href="profile.html">
+                    My Account
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="retrun.html">
+                    Returns
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Lucky Styles. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ================= PROFILE JS ================= -->
+
+    <script
+        type="module"
+        src="./js/profile.js">
+    </script>
+
+</body>
+
+</html>
